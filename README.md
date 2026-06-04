@@ -5,7 +5,7 @@
 </p>
 
 <div align="center">
-<a href="https://www.instagram.com/tohidkhan6332/"><img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=G0B1&center=true&width=910&height=100&lines=TERMUX+GUIDE+COMMAND;PROGRAM+By+Mr-Tohid" alt="Typing SVG" /></a>
+<a href="https://www.instagram.com/kiran-sehgal/"><img src="https://readme-typing-svg.demolab.com?font=Ribeye&size=50&pause=1000&color=G0B1&center=true&width=910&height=100&lines=TERMUX+GUIDE+COMMAND;PROGRAM+By+Mr-Kiran" alt="Typing SVG" /></a>
 
 <p align="center"><b>A beginners friendly, Automated phishing tool with 30+ templates.</b></p>
 
@@ -53,7 +53,7 @@ pkg install git
 ```
 
  ```bash
-  git clone --depth=1 https://github.com/tohidkhan6332/zphisher.git
+  git clone --depth=1 https://github.com/kiran-sehgal/zphisher2026.git
   ```
 
 - Now go to cloned directory and run `zphisher.sh` -

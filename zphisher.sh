@@ -1,9 +1,9 @@
 #!/bin/bash
 
 ##   Zphisher 	: 	Automated Phishing Tool
-##   Author 	: 	TOHID KHAN 
+##   Author 	: 	Kiran-Sehgal
 ##   Version 	: 	2.3.5
-##   Github 	: 	https://github.com/tohidkhan6332/zphisher
+##   Github 	: 	https://github.com/kiran-sehgal/zphisher2026
 
 
 ##                   GNU GENERAL PUBLIC LICENSE
@@ -216,16 +216,16 @@ banner() {
 		${ORANGE}      | |                                
 		${ORANGE}      |_|                ${RED}Version : ${__version__}
 
-		${GREEN}[${WHITE}-${GREEN}]${CYAN} Tool Created by tohid khan (mr.tohid)${WHITE}
+		${GREEN}[${WHITE}-${GREEN}]${CYAN} Tool Created by Kiran Sehgal (mr.kiran)${WHITE}
 	EOF
 }
 
 ## Small Banner
 banner_small() {
 	cat <<- EOF
-		${BLUE}[+] 𝗔𝗨𝗧𝗛𝗢𝗥   :  𝐌𝐫 𝐓𝐨𝐡𝐢𝐝
-		${BLUE}[+] 𝗙𝗔𝗖𝗘𝗕𝗢𝗢𝗞 :  𝐓𝐨𝐡𝐢𝐝𝐊𝐡𝐚𝐧6333
-		${BLUE}[+] 𝗚𝗜𝗧𝗛𝗨𝗕    :   𝐓𝐨𝐡𝐢𝐝𝐊𝐡𝐚𝐧6332
+		${BLUE}[+] 𝗔𝗨𝗧𝗛𝗢𝗥   :  Mr. Kiran
+		${BLUE}[+] 𝗙𝗔𝗖𝗘𝗕𝗢𝗢𝗞 :  Kiran Sehgal
+		${BLUE}[+] 𝗚𝗜𝗧𝗛𝗨𝗕    :   Kiran 007
 		${BLUE}
 		${BLUE}  ░▀▀█░█▀█░█░█░▀█▀░█▀▀░█░█░█▀▀░█▀▄
 		${BLUE}  ░▄▀░░█▀▀░█▀█░░█░░▀▀█░█▀█░█▀▀░█▀▄
